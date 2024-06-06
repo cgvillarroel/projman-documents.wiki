@@ -367,7 +367,7 @@ The project Summary Milestone Schedule is presented below. As requirements are m
 
 [%header,cols=2*]
 |===
-2+|Summary Milestone Schedule ΓÇô List key project milestones relative to project start.
+2+|Summary Milestone Schedule – List key project milestones relative to project start.
 
 |*Project Milestone*
 |*Target Date (mm/dd/yyyy)*
@@ -400,7 +400,7 @@ The following table contains a summary budget based on the planned cost componen
 
 [%header,cols=2*]
 |===
-2+|Summary Budget ΓÇô List component project costs (Prototype)
+2+|Summary Budget – List component project costs (Prototype)
 
 |*Project Component*
 |*Monthly Cost*
