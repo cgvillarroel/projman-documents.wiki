@@ -71,7 +71,7 @@ s|Company Logo:
 a|
 
 ifdef::backend-docbook5[]
-image::../images/apc_logo.png
+image::../images/apc_logo.png[]
 endif::backend-docbook5[]
 ifndef::backend-docbook5[]
 image::https://raw.githubusercontent.com/cgvillarroel/projman-documents/main/images/apc_logo.png[]
@@ -92,16 +92,15 @@ s|Client:
 
 Asia Pacific College (APC) is a private college in Makati, Philippines that offers programs related to information technology, computing, arts, business management, engineering, and architecture. Its tagline embodies one of its core values: “Real Projects. Real Learning.” It teaches its students practical skills by having them work on real-world projects in project-based learning (PBL) courses.
 
-
-=== Project: PubRAMS: A Project Document Publishing System
-
-PubRAMS is a solution made for Asia Pacific College (APC) that aims to address the tedious and potentially confusing process of publishing student project documents to the school's library. This process involves the exchange of documents across multiple channels among staff from different offices. Associated processes also involve tedious encoding of numerous projects details for recording, publishing, and analyzing purposes. This solution aims to consolidate all these processes onto a single platform, automating processes and providing tools to simplify interactions.
-
 The vision, mission, and values of APC are as follows:
 
 Vision.:: Asia Pacific College envisions itself to be the preferred Higher Education Institution bridging academe and industry with its programs founded on the concepts and applications of IT, guided by the core values of integrity, industry and innovation that works.
 Mission.:: Asia Pacific College, powered by education and industry professionals as faculty and a balanced curriculum, aims to provide business and the information and communications technology industry in the Philippines and in the global community lifelong learning graduates who are anchored on the principles of integrity and professionalism.
 Values.:: APC aims to produce graduates with strong sense of industry or hard work, integrity or being honest and having strong moral / ethical principles, and innovation or constantly introducing new and creative methods or ideas.
+
+=== Project: PubRAMS: A Project Document Publishing System
+
+PubRAMS is a solution made for Asia Pacific College (APC) that aims to address the tedious and potentially confusing process of publishing student project documents to the school's library. This process involves the exchange of documents across multiple channels among staff from different offices. Associated processes also involve tedious encoding of numerous projects details for recording, publishing, and analyzing purposes. This solution aims to consolidate all these processes onto a single platform, automating processes and providing tools to simplify interactions.
 
 == Business Case
 
@@ -226,8 +225,8 @@ Listed are the preliminary constraints for the proposed project:
 |Project Milestone
 |Target Date (mm/dd/yyyy)
 
-Project Start
-04/18/2023
+|Project Start
+|04/18/2023
 
 |Project Analysis
 |06/09/2023
@@ -601,3 +600,20 @@ To properly assess the necessity of proposed changes, a change control board wil
 |Project Team leader
 |CCB Member
 |===
+
+=== Roles and Responsibilities
+
+To ensure that changes are smoothly implemented, the following describes the roles and responsibilities involved in the change management process:
+
+Change Control Board.:: Review and evaluate the necessity of the changes proposed.
+Project Manager.:: Update documentation, mediate communications, and notify all involved.
+Team.:: Propose changes when necessary, implement changes.
+
+=== Change Control Process
+
+The change control process is similar to the scope control process. However, it is not necessary to conduct regular monitoring; requests may be made at any point in time when deemed necessary. The process is as follows:
+
+. Any member or stakeholder may make a change request.
+. The project manager and project sponsor will assess whether the change is necessary. The project sponsor takes precedence over the project manager.
+. Should it be approved, the involved people will be notified, and the project manager will update the documentation accordingly.
+. The team will then implement the change.
