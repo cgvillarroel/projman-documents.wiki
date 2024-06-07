@@ -68,7 +68,14 @@ s|Registered Name:
 |Asia Pacific College
 
 s|Company Logo:
-e|Insert Logo
+a|
+
+ifdef::backend-docbook5[]
+image::../images/apc_logo.png
+endif::backend-docbook5[]
+ifndef::backend-docbook5[]
+image::https://raw.githubusercontent.com/cgvillarroel/projman-documents/main/images/apc_logo.png[]
+endif::backend-docbook5[]
 
 s|Address:
 |3 Humabon Place, Magallanes, Makati City, 1232
