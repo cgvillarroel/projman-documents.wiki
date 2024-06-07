@@ -531,3 +531,32 @@ The stakeholders of PubRAMS were identified by thoroughly examining the project 
 |provides information
 |concerned about process changes
 |===
+
+== Change Management Plan
+
+=== Introduction
+
+This project involves the development of software that intersects with many domains and departments within the school, and as such, changes may become necessary to ensure that the needs of the key stakeholders are addressed. The change management plan discusses the appropriate people, channels, and methods involved in implementing such changes.
+
+=== Change Control Board
+
+To properly assess the necessity of proposed changes, a change control board will be established to review and approve changes. The members are listed below. These members are to discuss and decide the necessity of changes to ensure that the project objectives are achieved in an organized and timely manner. Should a consensus not be reached, the decision of the head of the board will take precedence over the others. Approved changes will be documented, and all involved in the development of the project will be notified.
+
+[%header,cols=3*]
+|===
+|Name
+|Position
+|Role
+
+|Manuel Sebastian Sanchez
+|Project Sponsor
+|CCB Head
+
+|Jose Flavio Castillo
+|Project Adviser
+|CCB Member
+
+|Chase Villarroel
+|Project Team leader
+|CCB Member
+|===
