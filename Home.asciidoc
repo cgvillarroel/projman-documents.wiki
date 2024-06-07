@@ -62,6 +62,27 @@ endif::backend-docbook5[]
 
 == Company Profile
 
+[cols=2*]
+|===
+h|Registered Name:
+|Asia Pacific College
+
+h|Company Logo:
+e|Insert Logo
+
+h|Address:
+|
+
+h|Line of Business:
+|
+
+h|Type of Customers:
+|Students
+
+h|Client:
+|Manuel Sebastian Sanchez
+|===
+
 == Business Case
 
 === Executive Summary
