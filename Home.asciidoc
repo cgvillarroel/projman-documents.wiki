@@ -1,6 +1,6 @@
 = G07 SemiByte PubRAMS
 :toc:
-:toclevels: 3
+:toclevels: 2
 
 ifndef::backend-docbook5[]
 == Project Title
