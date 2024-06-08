@@ -1,7 +1,7 @@
 = G07 SemiByte PubRAMS
 :sectnums:
 :toc:
-:toclevels: 2
+:toclevels: 3
 
 ifndef::backend-docbook5[]
 :sectnums!:
