@@ -1,5 +1,5 @@
 = G07 SemiByte PubRAMS
-:sectnum:
+:sectnums:
 :toc:
 :toclevels: 2
 
