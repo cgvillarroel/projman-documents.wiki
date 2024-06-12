@@ -752,12 +752,12 @@ Quality management will be integrated into every aspect during the entire lifecy
 
 The approach includes the following steps:
 
-. Define Quality Standards:: The project team will define the quality standards necessary based on Agile and Scrum methodologies, with a focus to deliver value to the customer. 
-. Quality Planning:: The team will keep in touch and work closely with the stakeholders to properly identify the project requirements to prioritize most important features. The team will create a Product Backlog and set quality goals to ensure that each iteration of the product delivers value and meets quality standards.
-. Quality Control:: Quality Control measures will be implemented to ensure that the product meets the defined requirements and quality standards set by the stakeholders. This will include conducting tests and reviews during the lifecycle of the project to identify defects and/or issues.
-. Quality Assurance:: Quality assurance measures will be implemented to prevent defects and issues from occurring. The team assures to use best practices and processes to ensure the project meets the established standards and guidelines.
-. Continuous improvement:: The quality management plan will be reviewed and updated regularly based on project progress and lessons learned. This will involve collection and analyzation of feedback from stakeholders, identification of areas for improvement, and implementation of changes to improve the overall quality of the project.
-. Communication:: Constant communication between the project manager and stakeholders to ensure consistent feedback for it to reflect to the quality of the project.
+Define Quality Standards:: The project team will define the quality standards necessary based on Agile and Scrum methodologies, with a focus to deliver value to the customer. 
+Quality Planning:: The team will keep in touch and work closely with the stakeholders to properly identify the project requirements to prioritize most important features. The team will create a Product Backlog and set quality goals to ensure that each iteration of the product delivers value and meets quality standards.
+Quality Control:: Quality Control measures will be implemented to ensure that the product meets the defined requirements and quality standards set by the stakeholders. This will include conducting tests and reviews during the lifecycle of the project to identify defects and/or issues.
+Quality Assurance:: Quality assurance measures will be implemented to prevent defects and issues from occurring. The team assures to use best practices and processes to ensure the project meets the established standards and guidelines.
+Continuous improvement:: The quality management plan will be reviewed and updated regularly based on project progress and lessons learned. This will involve collection and analyzation of feedback from stakeholders, identification of areas for improvement, and implementation of changes to improve the overall quality of the project.
+Communication:: Constant communication between the project manager and stakeholders to ensure consistent feedback for it to reflect to the quality of the project.
 
 The project team will incorporate Agile methodologies in particular Scrum practices, including user stories, sprints, and retrospectives, to ensure that quality is built-in throughout the project's lifecycle and meets the organization's quality standards and the needs of the project stakeholders. 
 
