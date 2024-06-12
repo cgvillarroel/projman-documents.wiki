@@ -717,11 +717,11 @@ The change control process is similar to the scope control process. However, it 
 
 A Quality Management Plan is necessary for agile projects in order to assure quality throughout the project. The plan will define the quality standards that will be used to evaluate the PubRAMS project. Furthermore, the plan provides a framework for resolving quality concerns and specifying the roles and duties of team members in addition to outlining quality principles and procedures.
 
-The following Quality Management Plan aims to: 
+The following Quality Management Plan aims to:
 
 . Make sure the project satisfies or exceeds the expectations of stakeholders.
 . To achieve quality standards, clarify the roles and responsibilities of team members.
-. Determine and fix any potential quality problems. 
+. Determine and fix any potential quality problems.
 . Establish a structure to manage and uphold project quality across the course of the project.
 
 PubRAMS, a Project Document Publishing System managed by SemiByte, lead by Project Manager, Chase Villarroel, assures functionality and compatibility with the organization’s technological infrastructure as the Quality Management Plan iterates through how quality is controlled, maintained, and assessed throughout the lifecycle of the project. It ensures that the project meets or exceeds the expectations of all stakeholders.
@@ -740,7 +740,7 @@ The following are the roles and duties for the quality management plan:
 |Project Manager/Team Leader
 a|Establishes the acceptance standards and makes sure the final product satisfies all stakeholders.
 
-Oversees the team’s adherence to the plan and works with the sponsors, stakeholders, and development team to ensure quality in the final product. 
+Oversees the team’s adherence to the plan and works with the sponsors, stakeholders, and development team to ensure quality in the final product.
 |Project Development Team
 |Responsible for producing a high-caliber product and upholding the specified quality policies and standards.
 
@@ -752,14 +752,14 @@ Quality management will be integrated into every aspect during the entire lifecy
 
 The approach includes the following steps:
 
-Define Quality Standards:: The project team will define the quality standards necessary based on Agile and Scrum methodologies, with a focus to deliver value to the customer. 
+Define Quality Standards:: The project team will define the quality standards necessary based on Agile and Scrum methodologies, with a focus to deliver value to the customer.
 Quality Planning:: The team will keep in touch and work closely with the stakeholders to properly identify the project requirements to prioritize most important features. The team will create a Product Backlog and set quality goals to ensure that each iteration of the product delivers value and meets quality standards.
 Quality Control:: Quality Control measures will be implemented to ensure that the product meets the defined requirements and quality standards set by the stakeholders. This will include conducting tests and reviews during the lifecycle of the project to identify defects and/or issues.
 Quality Assurance:: Quality assurance measures will be implemented to prevent defects and issues from occurring. The team assures to use best practices and processes to ensure the project meets the established standards and guidelines.
 Continuous improvement:: The quality management plan will be reviewed and updated regularly based on project progress and lessons learned. This will involve collection and analyzation of feedback from stakeholders, identification of areas for improvement, and implementation of changes to improve the overall quality of the project.
 Communication:: Constant communication between the project manager and stakeholders to ensure consistent feedback for it to reflect to the quality of the project.
 
-The project team will incorporate Agile methodologies in particular Scrum practices, including user stories, sprints, and retrospectives, to ensure that quality is built-in throughout the project's lifecycle and meets the organization's quality standards and the needs of the project stakeholders. 
+The project team will incorporate Agile methodologies in particular Scrum practices, including user stories, sprints, and retrospectives, to ensure that quality is built-in throughout the project's lifecycle and meets the organization's quality standards and the needs of the project stakeholders.
 
 Overall, the Quality Management Approach for PubRAMS will prioritize delivering a high-quality product that would meet the customers’ requirements through Agile and Scrum methodologies. The approach is intended to be flexible and to be continuously refined to ensure that the project meets or exceeds the quality expectations of the stakeholders.
 
@@ -770,7 +770,7 @@ The development of PubRAMS puts great emphasis on quality by the team, which cal
 Product Quality requirements are as follows:
 
 * PubRAMS must be complete and operational and adheres to the technical requirements of the product backlog.
-* The interface must be user-friendly, easily accessible and have proper navigation. 
+* The interface must be user-friendly, easily accessible and have proper navigation.
 * The implementation must be compatible with the school’s current technological infrastructure.
 * Up-to-date security measures must be implemented to safeguard user privacy and security.
 
@@ -779,14 +779,14 @@ Ensuring Quality of Processes requires:
 * The project manager and development team to review and approve all project deliverables prior to submission of product to stakeholders.
 * The development team to implement a series of tests to assess quality assurance of the system with regards to its technical specifications and requirements.
 * A version control tool to be utilized to ensure modifications to the system to be properly documented and reviewed with proper authorization.
-* Regular sprint reviews to be conducted by the development team to identify and address any quality issues. 
+* Regular sprint reviews to be conducted by the development team to identify and address any quality issues.
 * The development team to create and follow a configuration management process to properly assess and ensure consistent development, testing, and deployment of the system.
 
 For compliance demonstration:
 * PubRAMS will undergo test and evaluation against established quality standards and requirements before deployment to the client.
 * The development team will maintain comprehensive documentation of all testing and evaluation for quality assurance which will be made available to the client upon request.
 * The development team will demonstrate the product to the client to ensure the system meets their requirements and expectations.
-=== Quality Assurance 
+=== Quality Assurance
 
 The Quality Assurance process for PubRAMS will be included in the Agile and Scrum methodologies to ensure quality through collaboration and continuous improvement. The following activities will be done:
 
@@ -814,7 +814,7 @@ Such reports keep stakeholders informed about the quality status of the project 
 
 The quality assurance metrics will be closely monitored, tracked, and reported regularly to ensure the quality of the product. Violations of these standards are to be reviewed and addressed.  The quality assurance procedure will also be reviewed frequently to possibly implement further improvements. PubRAMS must be ensured to meet the best of quality standards and for all quality assurance metrics to be closely monitored.
 
-=== Quality Control 
+=== Quality Control
 
 Quality Control is essential during the development process as it focuses on continuous testing and quality feedback. The process for PubRAMS will include the following:
 
@@ -826,17 +826,17 @@ Quality Control of PubRAMS will be an integral part of the development process, 
 
 === Quality Control Measurements
 
-Quality Control Measurements will be made during the development process to guarantee that the product fulfills the standards and criteria. Agile Scrum methodologies are to be utilized to promote continuous inspection and modification throughout the lifecycle of the project, which will adopt a transparent and collaborative approach to quality control. 
+Quality Control Measurements will be made during the development process to guarantee that the product fulfills the standards and criteria. Agile Scrum methodologies are to be utilized to promote continuous inspection and modification throughout the lifecycle of the project, which will adopt a transparent and collaborative approach to quality control.
 
-The following quality control measurements will be used to assess the effectiveness of the quality control processes: 
+The following quality control measurements will be used to assess the effectiveness of the quality control processes:
 
-Defect Tracking:: Defects identified during testing will be documented. 
+Defect Tracking:: Defects identified during testing will be documented.
 Defect Resolution Rate:: The percentage of defects resolved within a defined timeframe will be measured.
 Test Coverage:: The percentage of system functionality covered by test cases will be tracked.
 User Acceptance Testing Results:: The number of unresolved issues identified during UAT will be tracked.
 Customer Satisfaction Surveys:: Post-launch surveys will be conducted to gauge user satisfaction with the system’s functionality and usability.
 
-Quality Control metrics will be reviewed, and the method will be adjusted as necessary during sprint reviews and retrospectives, and pinpoint potential improvement areas. The team will have regular assessments of the products’ quality and address any issues to ensure that the product satisfies the standards and requirements necessary. 
+Quality Control metrics will be reviewed, and the method will be adjusted as necessary during sprint reviews and retrospectives, and pinpoint potential improvement areas. The team will have regular assessments of the products’ quality and address any issues to ensure that the product satisfies the standards and requirements necessary.
 
 == Implementation Plan
 
