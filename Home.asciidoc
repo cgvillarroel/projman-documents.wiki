@@ -1156,7 +1156,7 @@ The WBS Dictionary contains all the details of the WBS which are necessary to su
 |2
 |1.4
 |Client Meetings
-|Meetings conducted with the potential clients
+4+|Meetings conducted with the potential clients
 
 |3
 |1.4.1
@@ -1563,10 +1563,10 @@ The WBS Dictionary contains all the details of the WBS which are necessary to su
 
 The Glossary of Terms will serve as a guide on terms mentioned within this document.
 
-WBS Code.:: A unique identifier assigned to each element in a Work Breakdown Structure for the purpose of designating the elements hierarchical location within the WBS.
+WBS Code.:: A unique identifier assigned to each element in a Work Breakdown Structure for the purpose of designating the element's hierarchical location within the WBS.
 Work Package.:: A Work Package is a deliverable or work component at the lowest level of its WBS branch.
 WBS Component.:: A component of a WBS which is located at any level.  It can be a Work Package or a WBS Element as there's no restriction on what a WBS Component is.
-WBS Element.:: A WBS Element is a single WBS component and its associated attributes located anywhere within a WBS.  A WBS Element can contain work, or it can contain other WBS Elements or Work Packages.
+WBS Element.:: A WBS Element is a single WBS component, and its associated attributes located anywhere within a WBS.  A WBS Element can contain work, or it can contain other WBS Elements or Work Packages.
 
 == Change Management Plan
 
