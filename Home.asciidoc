@@ -671,7 +671,7 @@ The Work Breakdown Structure presented here represents all the work required to 
 
 The outline view presents an easy to view and understand layout for the WBS.  
 
-[none]
+[no-bullet]
 * 0. PubRAMS
 * 1. Initiation
 ** 1.1. Proposal Writing
