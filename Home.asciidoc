@@ -1156,7 +1156,7 @@ The WBS Dictionary contains all the details of the WBS which are necessary to su
 |2
 |1.4
 |Client Meetings
-4+|Meetings conducted with the potential clients
+.4+|Meetings conducted with the potential clients
 
 |3
 |1.4.1
