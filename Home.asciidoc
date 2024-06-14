@@ -73,10 +73,10 @@ s|Company Logo:
 a|
 
 ifdef::backend-docbook5[]
-image::../images/apc_logo.png[]
+image:../images/apc_logo.png[APC Logo]
 endif::backend-docbook5[]
 ifndef::backend-docbook5[]
-image::https://raw.githubusercontent.com/cgvillarroel/projman-documents/main/images/apc_logo.png[]
+image:https://raw.githubusercontent.com/cgvillarroel/projman-documents/main/images/apc_logo.png[APC Logo]
 endif::backend-docbook5[]
 
 s|Address:
@@ -717,7 +717,12 @@ Listed are the preliminary assumptions for the proposed project:
 
 The project will be broken down into five phases: initiation, planning, execution, control, closeout. Below is the Work Breakdown Structure (WBS) tree view diagram, which serves as an overview.
 
+ifdef::backend-docbook5[]
 image:../images/wbs_tree.png[WBS Tree Structure View]
+endif::backend-docbook5[]
+ifndef::backend-docbook5[]
+image:https://raw.githubusercontent.com/cgvillarroel/projman-documents/main/images/wbs_tree.png[WBS Tree Structure View]
+endif::backend-docbook5[]
 
 === Scope Verification
 
@@ -1193,7 +1198,12 @@ The hierarchal structure is similar to the outline view but without indentation.
 
 === Tree Structure View
 
+ifdef::backend-docbook5[]
 image:../images/wbs_tree.png[WBS Tree Structure View]
+endif::backend-docbook5[]
+ifndef::backend-docbook5[]
+image:https://raw.githubusercontent.com/cgvillarroel/projman-documents/main/images/wbs_tree.png[WBS Tree Structure View]
+endif::backend-docbook5[]
 
 === WBS Dictionary
 
@@ -1954,7 +1964,12 @@ SemiByte will ensure effective implementation of the Human Resource Plan by clea
 
 An organizational chart for PubRAMS provides a visual representation of the project team's structure and the reporting relationships within the project. This chart clearly outlines the hierarchy, roles, and responsibilities of each team member, ensuring efficient communication and coordination. It helps in understanding the flow of information and authority, facilitating better management and execution of project activities. At the top of the organizational chart, the Product Sponsor provides resources and support for the project and is responsible for making major decisions. This role ensures that the project aligns with the organization's strategic goals and has the necessary backing to succeed. Directly under the Project Sponsor is the Project Manager, who oversees the project from the planning phase through to the closing phase. The Project Manager is responsible for ensuring that the project stays on track, meets its objectives, and is completed on time and within budget. Directly under the Project Manager Is the Project Leader as they facilitate the agile methodology among the team, removes any obstacles, and ensures the team adheres to its agreed processes.
 
-image::../images/org.png[Organizational Chart,scaledwidth=4in]
+ifdef::backend-docbook5[]
+image:../images/org.png[Organizational Chart,scaledwidth=4in]
+endif::backend-docbook5[]
+ifndef::backend-docbook5[]
+image:https://raw.githubusercontent.com/cgvillarroel/projman-documents/main/images/org.png[Organizational Chart]
+endif::backend-docbook5[]
 
 === Staffing Management
 
