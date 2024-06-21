@@ -1797,47 +1797,47 @@ Direct Costs::
 
 6+^h|Project Cost Management
 
-^h|Roles
-^h|Hourly Rate
-^h|Headcount
-^h|Months Rendered
-^h|Estimated Cost
-^h|Actual Cost
+h|Roles
+h|Hourly Rate
+h|Headcount
+h|Months Rendered
+h|Estimated Cost
+h|Actual Cost
 
 s|Team Lead (also Backend developer)
->|PHP 235.25
->|1
->|6 months
->|PHP 225,840
->|PHP 96,687.75
+|PHP 235.25
+|1
+|6 months
+|PHP 225,840
+|PHP 96,687.75
 
 s|Frontend developer
->|PHP 214.40
->|1
->|6 months
->|PHP 205,824
->|PHP 52,099.20
+|PHP 214.40
+|1
+|6 months
+|PHP 205,824
+|PHP 52,099.20
 
 s|UI/UX designer
->|PHP 172.13
->|1
->|6 months
->|PHP 165,244.80
->|PHP 29,434.23
+|PHP 172.13
+|1
+|6 months
+|PHP 165,244.80
+|PHP 29,434.23
 
 s|QA Tester
->|PHP 152.65
->|2
->|3 months
->|PHP 146,544
->|PHP 9,006.35; PHP 14,654.40
+|PHP 152.65
+|2
+|3 months
+|PHP 146,544
+|PHP 9,006.35; PHP 14,654.40
 
 s|TOTAL
->|
->|
->|
->|PHP 743,452.80
->|PHP 201,881.93
+|
+|
+|
+|PHP 743,452.80
+|PHP 201,881.93
 
 6+^h|Software Cost
 
@@ -1849,46 +1849,46 @@ s|TOTAL
 ^h|Actual Cost
 
 s|Microsoft Azure
->|PHP 5748.06
->|1
->|3
->|
->|PHP 17,244.18
+|PHP 5748.06
+|1
+|3
+|
+|PHP 17,244.18
 
 s|Microsoft 365 Business Standard
->|PHP 730.49
->|100
->|1
->|
->|PHP 73,049.00
+|PHP 730.49
+|100
+|1
+|
+|PHP 73,049.00
 
 s|TOTAL
->|
->|
->|
->|
->|PHP 90,293.18
+|
+|
+|
+|
+|PHP 90,293.18
 
 6+^h|Contingency Cost
 
 s|Emergency Funds
->|PHP 6,750.00
->|
->|
->|PHP 40,500
->|
+|PHP 6,750.00
+|
+|
+|PHP 40,500
+|
 
 s|TOTAL
->|
->|
->|
->|PHP 874,245.98
->|PHP 292,175.11
+|
+|
+|
+|PHP 874,245.98
+|PHP 292,175.11
 |===
 
 _References: https://ph.indeed.com/career/; https://www.microsoft.com/en-us/microsoft-365/enterprise/office365-plans-and-pricing; https://azure.microsoft.com/en-us/pricing/calculator/_
 
-The estimated labor cost for this project is computed based on each role’s hourly rate, then multiplied by expected hours rendered per day--which is 8 hours--then multiplied by assumed business days per month--which is 20 days--and lastly is multiplied by the number of months each role’s work took place. The formula goes like this: hourly rate \* expected hours rendered \* business days per month \* number of months rendered (Team Lead sample: 235.25 \* 8 \* 20 \* 6 = 225,840).
+The estimated labor cost for this project is computed based on each role’s hourly rate, then multiplied by expected hours rendered per day--which is 8 hours--then multiplied by assumed business days per month--which is 20 days--and lastly is multiplied by the number of months each role’s work took place. The formula goes like this: hourly rate * expected hours rendered * business days per month * number of months rendered (Team Lead sample: 235.25 * 8 * 20 * 6 = 225,840).
 
 [%header,cols=3*]
 |===
@@ -1898,119 +1898,119 @@ The estimated labor cost for this project is computed based on each role’s hou
 
 |2.1.1
 |Business Case
->|PHP 2,823.00
+|PHP 2,823.00
 
 |2.1.2
 |Stakeholder Management Strategy
->|PHP 1,721.30
+|PHP 1,721.30
 
 |2.1.3
 |Stakeholder Analysis
->|PHP 1,882.00
+|PHP 1,882.00
 
 |2.1.4
 |Project Charter
->|PHP 3,430.40
+|PHP 3,430.40
 
 |2.1.5
 |Scope Management Plan
->|PHP 2,352.50
+|PHP 2,352.50
 
 |2.1.6
 |Cost Management Plan
->|PHP 2,442.40
+|PHP 2,442.40
 
 |2.1.7
 |Time Management Plan
->|PHP 2,442.40
+|PHP 2,442.40
 
 |2.1.8
 |Work Breakdown Structure
->|PHP 3,430.40
+|PHP 3,430.40
 
 |2.1.9
 |Human Resource Management Plan
->|PHP 1,221.20
+|PHP 1,221.20
 
 |2.1.10
 |Change Management Plan
->|PHP 1,882.00
+|PHP 1,882.00
 
 |2.1.11
 |Communication Management Plan
->|PHP 3,663.60
+|PHP 3,663.60
 
 |2.1.12
 |Quality Management Plan
->|PHP 3,663.60
+|PHP 3,663.60
 
 |2.1.13
 |Risk Management Plan
->|PHP 1,721.30
+|PHP 1,721.30
 
 |2.1.14
 |Procurement Management Plan
->|PHP 1,715.20
+|PHP 1,715.20
 
 |3.4.3
 |Host in Microsoft Azure
->|PHP 7,194.40
+|PHP 7,194.40
 
 |3.4.2
 |Upload bibliography to Koha
->|PHP 7,102.00
+|PHP 7,102.00
 
 |3.4.1
 |Download reports
->|PHP 13,184.60
+|PHP 13,184.60
 
 |3.3.2
 |File uploading and management
->|PHP 15,012.90
+|PHP 15,012.90
 
 |3.3.1
 |Status check
->|PHP 19,066.90
+|PHP 19,066.90
 
 |3.2.3
 |EC Head assign paper to proofreader
->|PHP 6,206.95
+|PHP 6,206.95
 
 |3.2.2
 |Status check
->|PHP 5,951.30
+|PHP 5,951.30
 
 |3.1.3
 |Submit project
->|PHP 13,792.75
+|PHP 13,792.75
 
 |3.1.2
 |Assigning user roles
->|PHP 7,086.02
+|PHP 7,086.02
 
 |3.1.1
 |MS Entra ID Login
->|PHP 8,192.00
+|PHP 8,192.00
 
 |3.1.4.2
 |Instructor to XD
->|PHP 7,439.90
+|PHP 7,439.90
 
 |3.2.1.1
 |Create groups
->|PHP 8,306.80
+|PHP 8,306.80
 
 |3.2.1.2
 |Edit groups
->|PHP 10,189.01
+|PHP 10,189.01
 
 |3.2.1.3
 |Delete groups
->|PHP 3,053.35
+|PHP 3,053.35
 
 s|TOTAL
 s|
->s|PHP 201,881.93
+s|PHP 201,881.93
 |===
 
 The actual labor costs for this project are computed by all hours rendered by all members of the team per work package. The table below shows all the hours rendered by all the members of the team.
@@ -2025,39 +2025,39 @@ The actual labor costs for this project are computed by all hours rendered by al
 
 |Chase Villarroel
 |Team Lead (and Backend developer)
->|411 hours
->|PHP 235.25
->|PHP 96,687.75
+|411 hours
+|PHP 235.25
+|PHP 96,687.75
 
 |Aliyah Kirstie Lopez
 |Frontend developer
->|243 hours
->|PHP 214.40
->|PHP 52,099.20
+|243 hours
+|PHP 214.40
+|PHP 52,099.20
 
 |James Alfafara
 |UI/UX Designer
->|171 hours
->|PHP 172.13
->|PHP 29,434.23
+|171 hours
+|PHP 172.13
+|PHP 29,434.23
 
 |Jethro Rae Garcia
 |QA Tester
->|59 hours
->|PHP 152.65
->|PHP 9,006.35
+|59 hours
+|PHP 152.65
+|PHP 9,006.35
 
 |Alexandra Noynay
 |QA Tester
->|96 hours
->|PHP 152.65
->|PHP 14,654.40
+|96 hours
+|PHP 152.65
+|PHP 14,654.40
 
 s|TOTAL
 |
->|
->|
->s|PHP 201,881.93
+|
+|
+s|PHP 201,881.93
 |===
 
 The total actual labor costs equate to the total labor costs of all work packages in the OpenProject setup.
