@@ -1656,6 +1656,432 @@ Work Package.:: A Work Package is a deliverable or work component at the lowest 
 WBS Component.:: A component of a WBS which is located at any level.  It can be a Work Package or a WBS Element as there's no restriction on what a WBS Component is.
 WBS Element.:: A WBS Element is a single WBS component, and its associated attributes located anywhere within a WBS.  A WBS Element can contain work, or it can contain other WBS Elements or Work Packages.
 
+== Cost Management Plan
+
+=== Introduction
+
+The Cost Management Plan of PubRAMS is to track the cost of the following expenses throughout the months of making the project. The costing sets the format and standards by which the project costs are measured, reported, and controlled.
+
+==== Cost Management Responsibilities
+
+The Project Manager oversees overall cost management and is the main contact for cost-related concerns.
+
+The Finance Team is responsible for ensuring that the approved budget is monitored and aligned with the project.
+
+
+==== Cost Change Approval:
+
+* The Project Manager must approve all cost changes before implementation.
+* In case of cost changes or exceeding the budget, consultation with the project sponsor is necessary before any implementation or modification.
+
+==== Cost Measurement and Reporting:
+
+* The Cost Performance Index (CPI) and schedule performance index (SPI) will be utilized for monthly measurement and reporting of costs.
+* Monthly reports are to be sent to the project sponsor
+
+==== Budget Format and Standards:
+
+* The budget will be displayed coherently, using an excel spreadsheet format to ensure budget clarity.
+* The budget will be divided into rows, and each item will have a detailed cost estimate assigned to it.
+* The budgets will undergo monthly updates if any costing modifications.
+* Documentation of the budgets will be conducted in case of any changes or changes in the costing.
+
+=== Cost Management Approach
+
+This section explains the cost management approach of the PubRAMS project:
+
+* *Clear definition of costs*: The team in charge of the project will collaborate extensively with stakeholders to precisely determine and record all the expenses related to the project, such as wages, supplies, machinery, and other costs.
+* *Budget development and tracking*: A comprehensive budget for the project will be created and consistently revised during the project's duration, with expenses being monitored and communicated.
+* *Cost variance analysis*: The project team will monitor the expenses during the project and analyze any discrepancies to identify and rectify any instances of excessive spending or cost savings.
+* *Cost estimates*: To ensure that the project budget is precise and practical, the project team will apply various cost estimation methods.
+* *Reporting and communication:*- Reports on expenses will be generated and distributed to stakeholders, including the project sponsor, project team, and management.
+* *Cost management roles and responsibilities*: Roles and responsibilities for managing expenses will be established and communicated to the members of the project team.
+* *Approval process for changes:*- A process that needs approval to implement changes.
+
+By applying these practices, the project team will control costs and ensure that the project remains on track with the assigned budget.
+
+=== Measuring Project Costs
+
+The Cost Management Plan for the PubRAMS project will include a detailed approach for measuring project costs using Earned Value Management (EVM). This will involve capturing and reporting on various Earned Value metrics, such as:
+
+* *Budgeted Cost of Work Scheduled (BCWS) or Planned Value (PV)*- These measures the budgeted costs of the work that was planned to be completed at a specific point in time.
+* *Budgeted Cost of Work Performed (BCWP) or Earned Value (EV)*- These measure the budgeted costs of the work that has been completed at a specific point in time.
+* *Actual Cost of Work Performed (ACWP) or Actual Cost (AC)*- These measures the actual costs incurred for the work that has been completed at a specific point in time.
+
+These metrics will be used to perform cost variance analysis (CV), schedule performance index (SPI), and cost performance index (CPI) to measure the project's cost performance over time.
+
+To help capture these metrics, the project team will use project management software capable of tracking and reporting on EVM metrics. This software will also be used to forecast future project costs, and to review cost performance over time, across work packages or schedule activities.
+
+*Cost Variance (CV)* measures the difference between the actual cost and the planned cost of the project. It is calculated by subtracting the actual cost from the planned cost. A negative CV indicates the project is over budget, while a positive CV indicates it.
+
+The *Schedule Performance Index (SPI)* measures the project's schedule performance by comparing the planned schedule to the actual schedule. This index is calculated as the ratio of the BCWP to the BCWS. It is calculated by dividing the earned value by the planned value. A value of 1 indicates that the project is on schedule, while a value less than 1 indicates that the project is behind schedule, and a value greater than 1 indicates that the project is ahead of schedule.
+
+The *Cost Performance Index (CPI)* measures the project's cost performance by comparing the actual cost to the planned cost. This index is calculated as the ratio of the BCWP to the ACWP. It is calculated by dividing the value earned by the actual cost. A value of 1 indicates that the project is on budget, while a value less than 1 indicates that the project is over budget, and a value greater than 1 indicates that the project is under budget.
+
+In summary, the Cost Management Plan will ensure that the project costs are effectively managed and controlled throughout the project’s lifecycle by using Earned Value Management metrics, schedule performance index, and cost performance index.
+
+These metrics will help the team to identify the areas where the project is underperforming and take corrective actions to bring the project in the right direction.
+
+=== Reporting Format
+
+To present the cost management plan for the PubRAMS Project, a spreadsheet or table would be the recommended reporting format. This format will cover all pertinent cost information, including the project budget, actual costs incurred, projected costs, and any variances or discrepancies that may occur.
+
+The reporting format for the cost management plan of the PubRAMS Project would include the following elements:
+
+* *Executive Summary*: An overview of the cost management plan, including the project's budget, any significant cost differences, and the actions taken to address them.
+* *Budget Overview*: A detailed breakdown of the project's budget, showing the total project cost, costs for each phase or deliverable, and expenses related to various project resources (e.g., labor, materials, equipment).
+* *Cost Variance Analysis*: A thorough analysis of variations between the actual costs incurred and the budgeted costs. This analysis explains the reasons behind the differences, their impact on the project, and the steps taken to resolve them.
+* *Budget Forecast*: An estimate of future project costs, considering potential variations and their potential effects on the overall project.
+* *Cost Management Metrics*: Key indicators measuring the project's cost performance, such as cost variance, cost performance index (CPI), and schedule performance index (SPI).
+* *Approval and Sign-off*: A section for the project manager and key stakeholders to review, approve, and officially sign off on the cost management plan.
+* *Appendices*: Additional supporting documents, such as detailed cost breakdowns, invoices, or change request forms, are included for reference.
+
+=== Cost Variance Response Process
+
+The Cost Variance Response process for the PubRAMS project will be as follows:
+
+. *Identification of Variance*
+** The project manager is responsible for detecting and reporting any variations in cost to the project sponsor.
+** The project manager will employ earned value metrics and other cost management tools to identify and monitor discrepancies.
+. *Analysis of Variance*
+** The Project Manager will analyze the variance to identify the root cause and develop corrective actions options.
+** The Project Manager will also assess the impact of the variance on the project schedules and scope.
+. *Presentation of Options*
+** The Project Manager will provide the Project Sponsor with wide options for corrective action.
+** The options will be based on the root cause of the variance and the impact on the project schedule and scope.
+. *Approval of Corrective Action*
+** The Project Sponsor will review the options and approve an appropriate action to bring the project back on budget.
+** This may include increasing the budget, reducing scope or quality, or implementing other corrective actions.
+. *Implementation of Corrective Action*
+** The Project Manager will implement the approved corrective action and monitor the results.
+** The Project Manager will also update the project schedule and budget accordingly.
+. *Reporting*
+** In the Monthly Project Status Report, the Project Manager will incorporate information about the cost variance, specifics regarding the corrective actions implemented, and the outcomes achieved.
+** The Project Manager will consistently provide updates on the project's budget and schedule.
+
+Throughout the project lifecycle, the Cost Variance Response process will remain active. The Project Manager will oversee monitoring and control of project costs, while the Project Sponsor will grant approval for any required corrective actions.
+
+=== Cost Change Control Process
+
+The cost change control process will include the following steps:
+
+. *Identifying cost changes* The Project Manager will recognize and document any proposed adjustments to the project budget or expenses using a designated form for cost change requests.
+. *Analyzing cost changes* The project team will carefully examine the suggested modifications to assess how they might impact on the project schedule, resources, and overall budget.
+. *Approval of the cost change* The cost change request will be reviewed and approved by the project sponsor and other relevant stakeholders.
+. *Implementing cost changes* Once approved, the Project Manager will ensure the smooth execution of the cost changes according to the project schedule and budget.
+. *Tracking and monitoring cost changes* The project team will actively monitor and track the effects of the cost changes on the project schedule and budget, making necessary adjustments to keep the project on the right track.
+. *Reporting on cost changes* The Project Manager will include information about the cost changes, along with relevant financial details and any corrective actions taken, in the regular project status reports.
+
+The cost change control process will be implemented to ensure that any changes to the project budget or expenses are identified, carefully analyzed, and approved promptly.
+
+By implementing this process, the project team aims to minimize the impact of cost changes on the project schedule and budget. Also, it helps to keep the project on track and aligned with its objectives.
+
+=== Project Budget
+
+Budgeting is a crucial component of project management that involves planning, estimating, and controlling project costs. For the PubRAMS project, a budget has been developed to ensure that project costs are identified, monitored, and controlled throughout the project's life cycle.
+
+The budget includes direct and indirect costs, and it is designed to provide the project team and stakeholders with a comprehensive understanding of the financial resources required to successfully complete the project. This budget will serve as a baseline for monitoring the project's financial performance and ensuring that it remains on track to meet its goals and objectives within the approved budget.
+
+Direct Costs::
+** Software Cost (MS Azure and MS 365 Business Standard): PHP 90,293.18 (6 Months)
+** Workforce Cost: PHP 743,452.80 (6 Months)
+** Contingency Cost: PHP 40,500 (for 6 months)
+** Total Project Cost: PHP 833,746 (for 6 months)
+
+[%header,cols=5*]
+|===
+5+|PubRAMS
+
+2+s|Budget: PHP 833,746
+3+s|Project Duration: 6 Months
+
+5+h|Project Cost Management
+
+5+h|Workforce Cost Estimate
+
+h|Roles
+h|Average Salary (Monthly)
+h|Total Salary
+h|Headcount
+h|Total Cost (6 Months)
+
+|Team Lead
+|PHP 56461
+|PHP 225,840.00
+|1
+|PHP 225,840.00
+
+|Frontend developer
+|PHP 51456
+|PHP 205,824.00
+|1
+|PHP 205,824.00
+
+|UI/UX designer
+|PHP 41310
+|PHP 165,244.80
+|1
+|PHP 165,244.80
+
+|QA Tester
+|PHP 36637
+|PHP 73,272.00
+|2
+|PHP 146,544
+
+|TOTAL
+4+s|PHP 743,452.80
+
+5+|Software Cost
+
+|Microsoft Azure
+|PHP 2,874.03
+|
+|
+|PHP 17,244.18
+
+|Microsoft 365 Business Standard
+|PHP 12,174.83
+|
+|
+|PHP 73,049.00
+
+|TOTAL
+4+s|PHP 90,293.18
+
+5+h|CONTINGENCY COST
+
+|Emergency
+|PHP 6,750
+|
+|
+|PHP 40,500
+|===
+
+[%header,cols=3*]
+|===
+|WBS ID
+|WBS NAME
+|LABOR COST
+
+|2.1.1
+|Business Case
+|PHP 2,823.00
+
+|2.1.2
+|Stakeholder Management Strategy
+|PHP 1,721.30
+
+|2.1.3
+|Stakeholder Analysis
+|PHP 1,882.00
+
+|2.1.4
+|Project Charter
+|PHP 3,430.40
+
+|2.1.5
+|Scope Management Plan
+|PHP 2,352.50
+
+|2.1.6
+|Cost Management Plan
+|PHP 2,442.40
+
+|2.1.7
+|Time Management Plan
+|PHP 2,442.40
+
+|2.1.8
+|Work Breakdown Structure
+|PHP 3,430.40
+
+|2.1.9
+|Human Resource Management Plan
+|PHP 1,221.20
+
+|2.1.10
+|Change Management Plan
+|PHP 1,882.00
+
+|2.1.11
+|Communication Management Plan
+|PHP 3,663.60
+
+|2.1.12
+|Quality Management Plan
+|PHP 3,663.60
+
+|2.1.13
+|Risk Management Plan
+|PHP 1,721.30
+
+|2.1.14
+|Procurement Management Plan
+|PHP 1,715.20
+
+|3.4.3
+|Host in Microsoft Azure
+|PHP 7,194.40
+
+|3.4.2
+|Upload bibliography to Koha
+|PHP 7,102.00
+
+|3.4.1
+|Download reports
+|PHP 13,184.60
+
+|3.3.2
+|File uploading and management
+|PHP 15,012.90
+
+|3.3.1
+|Status check
+|PHP 19,066.90
+
+|3.2.3
+|EC Head assign paper to proofreader
+|PHP 6,206.95
+
+|3.2.2
+|Status check
+|PHP 5,951.30
+
+|3.1.3
+|Submit project
+|PHP 13,792.75
+
+|3.1.2
+|Assigning user roles
+|PHP 7,086.02
+
+|3.1.1
+|MS Entra ID Login
+|PHP 8,192.00
+
+|3.1.4.2
+|Instructor to XD
+|PHP 7,439.90
+
+|3.2.1.1
+|Create groups
+|PHP 8,306.80
+
+|3.2.1.2
+|Edit groups
+|PHP 10,189.01
+
+|3.2.1.3
+|Delete groups
+|PHP 3,053.35
+
+3+s|TOTAL   PHP 201,881.93
+|===
+
+== Schedule Management Plan
+
+=== Introduction
+ 
+The project schedule serves as a crucial roadmap for executing the project, providing the project team, sponsor, and stakeholders with a clear picture of the project's status at any given time. An effective schedule is essential for tracking progress and ensuring that the project stays on track.
+The Schedule Management Plan outlines the approach the project team will use to develop, monitor, and manage the project schedule. This plan includes the methodologies and tools for creating the schedule and the processes for monitoring progress and handling changes.
+ 
+=== Schedule Management Approach
+
+Project schedules will be created using Open Project, starting with the deliverables identified in the project’s Work Breakdown Structure (WBS). The process will include several key steps:
+
+* *Activity Definition*: Identifying the specific work packages required to complete each delivery.
+* *Activity Sequencing*: Determining the order of work packages and establishing relationships between project activities.
+* *Activity Duration Estimation*: Calculating the number of work periods needed to complete each work package.
+* *Resource Estimation*: Assigning resources to work packages to complete the schedule development.
+
+After developing a preliminary schedule, it will be reviewed by the project team and any resources tentatively assigned to project tasks. The project team and resources must agree on the proposed work package assignments, durations, and overall schedule. Once consensus is reached, the project sponsor will review and approve the schedule, which will then be baselined. 
+
+=== Schedule Control
+
+Once a preliminary schedule has been developed, it will undergo a review by the project team and any resources tentatively assigned to project tasks. The project team and resources must agree on the proposed work package assignments, durations, and overall schedule. Upon reaching this consensus, the project sponsor will review and approve the schedule, after which it will be baselined.
+
+==== Designated Milestones for the Project Schedule:
+
+* Completion of scope statement and WBS/WBS Dictionary
+* Baselined project schedule
+* Approval of final project budget
+* Project kick-off
+* Approval of roles and responsibilities
+* Requirements definition approval
+* Completion of data mapping/inventory
+* Project implementation
+* Acceptance of final deliverables
+
+==== Roles and Responsibilities for Schedule Development:
+
+* *Project Manager*:
+** Facilitate work package definition, sequencing, and estimation of duration and resources with the project team.
+** Create the project schedule using Open Project.
+** Validate the schedule with the project team, stakeholders, and project sponsor.
+** Obtain schedule approval from the project sponsor and baseline the schedule.
+* *Project Team*:
+** Participate in work package definition, sequencing, and estimation of duration and resources.
+** Review and validate the proposed schedule.
+** Perform assigned activities once the schedule is approved.
+* *Project Sponsor*:
+** Participate in reviews of the proposed schedule.
+** Approve the final schedule before it is baselined.
+* *Project Stakeholders*:
+** Participate in reviews of the proposed schedule.
+** Assist in the validation of the schedule.
+
+=== Schedule Changes and Thresholds
+
+If any member of the project team identifies a need to change the schedule, the project manager and team will convene to review and evaluate the proposed change. This process involves determining the impacted tasks, the variance caused by the potential change, and exploring any alternatives or variance resolution activities. The goal is to assess how these changes would affect the scope, schedule, and resources.
+
+*Evaluation and Decision-Making*:
+
+* The project manager and team will identify tasks impacted by the proposed change.
+* They will analyze the variance resulting from the change and explore alternatives or variance resolution activities.
+* The potential impact on scope, schedule, and resources will be evaluated.
+
+*Thresholds for Schedule Change Requests*:
+
+* A schedule change request must be submitted to the project sponsor for approval if either of the following conditions is met:
+* The proposed change is estimated to reduce or increase the duration of an individual work package by 10% or more.
+* The proposed change is estimated to reduce or increase the duration of the overall baseline schedule by 10% or more.
+
+*Minor Change Requests*:
+
+* Change requests that do not meet these thresholds may be submitted to the project manager for approval.
+
+*Post-Approval Actions*:
+
+* Once a change request has been reviewed and approved, the project manager is responsible for adjusting the schedule accordingly.
+* The project manager will communicate all changes and their impacts to the project team, project sponsor, and stakeholders.
+* The project manager must ensure all change requests are archived in the project records repository.
+
+By following this process, the project team ensures that schedule changes are carefully evaluated and appropriately managed, maintaining control over the project timeline and ensuring alignment with project objectives.
+
+=== Scope Change
+
+Any changes in the project scope, approved by the project sponsor, will require the project team to evaluate the scope change's effect on the current schedule. If the project manager determines that the scope change will significantly affect the current project schedule, he/she may request that the schedule be re-baselined in consideration of any changes which need to be made as part of the new project scope. The project sponsor must review and approve this request before the schedule can be re-baselined.
+
+The process will include the following steps:
+
+. *Identification of the Scope Change*:
+** The project team identifies any new deliverables or requirements that need to be added to the project.
+. *Impact Assessment*:
+** The project team assesses the impact of the scope change on the project schedule and resources.
+** This evaluation includes determining the extra time and resources required to complete the new deliverables or requirements, and any potential project schedule delays.
+. *Schedule and Resource Analysis*:
+** The project team analyzes the status of the project schedule and resources to determine how the scope change will affect the project moving forward.
+. *Approval Process*:
+** The scope change is reviewed and approved by the project sponsor and key stakeholders.
+** The project sponsor makes the final decision on whether to proceed with the scope change.
+. *Implementation*:
+** Once the scope change is approved, the project team integrates the new deliverables or requirements into the project schedule and resource plan.
+. *Monitoring and Control*:
+** The project team monitors the scope change's progress and makes any necessary adjustments to the project schedule and resources to ensure that the project remains on track. 
+. *Closeout*:
+** The scope change is closed out once all new deliverables or requirements have been completed and the project schedule and resources have been updated accordingly.
+
 == Change Management Plan
 
 === Introduction
@@ -1707,6 +2133,143 @@ The change control process is similar to the scope control process. However, it 
 . The change control board will assess whether the change is necessary. The project sponsor takes precedence over the other members of the board.
 . Should it be approved, the involved people will be notified, and the project manager will update the documentation accordingly.
 . The team will then implement the change.
+
+== Human Resources
+
+=== Introduction
+
+Effective human resource management is crucial for project success. It ensures that projects are staffed with the right individuals and managed professionally to deliver results on time. Clearly defining roles, duties, and performance metrics is vital for creating an efficient and effective project strategy.
+
+Our project team will be managed through this comprehensive plan, which will clearly define each team member's roles and responsibilities. Prioritizing communication will ensure optimal productivity. By outlining roles, decision-making authority, responsibilities, and required skills, this plan clarifies the key tasks for each project team member, ensuring everyone understands their contributions to the project's success.
+
+=== Roles and Responsibilities
+
+SemiByte will ensure effective implementation of the Human Resource Plan by clearly defining and assigning roles and responsibilities.
+
+[%header,cols=4*]
+|===
+|Role
+|Authority
+|Responsibility
+|Competency
+
+|Project Sponsor (Manuel Sebastian S. Sanchez)
+|Holds ultimate decision-making authority for the project.
+|Defines the project scope, goals, and objectives. Reviews and approves project deliverables and changes.
+|Demonstrates strong leadership qualities, strategic thinking, and effective stakeholder communication skills.
+
+|Product Owner (Manuel Sebastian S. Sanchez)
+|Approves the project's business case and budget, provides strategic direction and resources, and makes decisions on ideas pitched by the team, either approving or rejecting them as necessary.
+|Responsible for making strategic decisions, collaborating closely with the development team, and ensuring the attainment of business objectives.
+|Demonstrates strong leadership and strategic thinking skills. Communicates effectively, particularly in team meetings, and consistently maintains a professional demeanor throughout the project.
+
+|Project Manager (Jojo F. Castillo)
+|Holds authority within the project boundaries.
+|The Project Manager is tasked with overseeing the project's scope, ensuring it stays within predefined boundaries, while also being responsible for executing and delivering the project.
+|Demonstrates strong project management, leadership, and communication skills.
+
+|Project Leader (Chase Villarroel)
+|Facilitates the team's processes, ensuring adherence to agile principles.
+|Guides and monitors the team's progress, ensuring adherence to the Scrum framework. Works closely with the Project Manager to ensure the project progresses within scope.
+|Must possess a thorough understanding of Agile principles and Scrum practices, including proficiency in Scrum artifacts, ceremonies, and roles.
+
+|Project Team
+|Each team member may have varying levels of authority depending on their position and expertise.
+|The Project Team is accountable for creating project deliverables and collaborating with other team members to ensure project success. This involves comprehending and following the project's scope, identifying any risks or issues related to scope, and effectively communicating these matters to the Project Manager and Project Leader.
+|The competency of a project team encompasses a blend of technical skills, problem-solving abilities, and effective communication necessary for successful project execution.
+
+|Backend Developer (Chase Villarroel)
+|Authority to identify and address technical issues, bugs, and challenges that arise during the development process.
+|Work with business analysts, designers, and testers to ensure effective coordination and successful delivery of project tasks.
+|Proficiency in relevant programming languages, software development expertise, and strong problem-solving skills.
+
+|Frontend Developer (James Alfafara, Aliyah Kirstie Lopez)
+|Possesses authority over its technical aspects and provides guidance on feasibility and implementation strategy.
+|Responsible for providing leadership and guidance to the back-end developer, maintaining open communication with the Project Manager and back-end developer, and ensuring adherence to project deadlines.
+|Proficiency in relevant programming languages, software development expertise, and strong problem-solving skills.
+
+|UI/UX Designer (James Alfafara)
+|Leads in creating intuitive interfaces that meet user and business goals, ensuring usability and consistency.
+|Responsible for designing intuitive and visually appealing interfaces for digital products that align with user needs and business objectives.
+|Proficiency in relevant programming languages, software development expertise, and strong problem-solving skills.
+
+|Quality Assurance
+|Enforces adherence to quality standards, processes, and methodologies
+|Testers perform various types of testing, including functional testing, integration testing, performance testing, and user acceptance testing, to ensure the software meets quality standards.
+|Able to collaborate effectively with development teams, stakeholders, and other team members, prioritize clear communication and collaboration skills.
+|===
+
+=== Project Organizational Charts
+
+An organizational chart for PubRAMS provides a visual representation of the project team's structure and the reporting relationships within the project. This chart clearly outlines the hierarchy, roles, and responsibilities of each team member, ensuring efficient communication and coordination. It helps in understanding the flow of information and authority, facilitating better management and execution of project activities. At the top of the organizational chart, the Product Sponsor provides resources and support for the project and is responsible for making major decisions. This role ensures that the project aligns with the organization's strategic goals and has the necessary backing to succeed. Directly under the Project Sponsor is the Project Manager, who oversees the project from the planning phase through to the closing phase. The Project Manager is responsible for ensuring that the project stays on track, meets its objectives, and is completed on time and within budget. Directly under the Project Manager Is the Project Leader as they facilitate the agile methodology among the team, removes any obstacles, and ensures the team adheres to its agreed processes.
+
+ifdef::backend-docbook5[]
+image:../images/org.png[Organizational Chart,scaledwidth=4in]
+endif::backend-docbook5[]
+ifndef::backend-docbook5[]
+image:https://raw.githubusercontent.com/cgvillarroel/projman-documents/main/images/org.png[Organizational Chart]
+endif::backend-docbook5[]
+
+=== Staffing Management
+
+The Staffing Management Plan for PubRAMS will be thoroughly reviewed and monitored as it is critical to the project's successful deployment. It encompasses the strategies and procedures the team will employ to acquire, manage, and release personnel throughout the project lifecycle.
+
+* The project sponsor will ensure the acquisition of necessary personnel for the project, ensuring roles are filled with requisite skills and responsibilities. The majority of the workforce responsible for managing and maintaining the web application will be sourced internally.
+* Training programs will be implemented to address identified skill gaps among team members, ensuring they have the necessary knowledge and capabilities to perform effectively in their roles.
+* Regular performance reviews will be conducted and closely monitored to evaluate each team member's contributions to the project. These reviews serve as a mechanism to ensure alignment with project requirements and goals.
+
+The project's Human Resource and Staffing plan may undergo changes to accommodate contingencies and updates as the project progresses. Updates to the staffing management will ensure the fulfillment of necessary roles and responsibilities to successfully complete the project.
+
+[%header,cols=5*]
+|===
+|Role
+|Project Responsibility
+|Skills Required
+|Performance Review
+|Recognition and Rewards
+
+|Project Manager
+|The Project Manager is tasked with overseeing the project's scope, ensuring it stays within predefined boundaries, while also being responsible for executing and delivering the project.
+|Strong project management, leadership, and communication skills.
+|Regularly review performance, offer constructive feedback, and resolve any issues promptly.
+|The project manager will establish a recognition and rewards system to motivate team members and foster high performance.
+
+|Project Leader
+|Guides and monitors the team's progress, ensuring adherence to the Scrum framework. Works closely with the Project Manager to ensure the project progresses within scope.
+|Strong leadership Team management abilities Excellent communication Time management skills.
+|Regularly conduct performance reviews to assess team members' progress and achievements. Provide constructive feedback and set performance goals aligned with the project's objectives.
+|Recognize their exceptional leadership, successful project delivery, and their ability to inspire and motivate team members, leading to positive project outcomes.
+
+|Project Team
+|Actively participate in project activities, collaborate with team members, and deliver assigned tasks and deliverables on time.
+|Possess effective collaboration and communication skills, the ability to work well in a team environment, and a strong commitment to meeting project objectives and deadlines. Additionally, have skills in web development, database management, and other relevant technical areas.
+|Evaluate each team member's contributions based on their adherence to deadlines, quality of work, teamwork skills, and ability to meet project objectives.
+|The project leader or manager will institute a system for recognition and rewards to motivate team members and foster high performance.
+
+|Backend Developer
+|Work with business analysts, designers, and testers to ensure effective coordination and successful delivery of project tasks.
+|Proficiency in Programming Languages, Problem-Solving Skills, Effective Communication, Teamwork, Time Management, Analytical Thinking
+|Reviews will encompass comprehensive code testing, progress assessment against timelines and documentation, and review of any revisions made since the last review cycle.
+|The project leader or manager will institute a system for recognition and rewards to motivate team members and foster high performance.
+
+|Frontend Developer
+|Responsible for providing leadership and guidance to the back-end developer, maintaining open communication with the Project Manager and back-end developer, and ensuring adherence to project deadlines.
+|Proficiency in Programming Languages, Problem-Solving Skills, Effective Communication, Teamwork, Time Management, Analytical Thinking
+|Reviews will encompass comprehensive code testing, progress assessment against timelines and documentation, and review of any revisions made since the last review cycle.
+|The project leader or manager will institute a system for recognition and rewards to motivate team members and foster high performance.
+
+|UI/UX Designer
+|Responsible for designing intuitive and visually appealing interfaces for digital products that align with user needs and business objectives.
+|Proficiency in Programming Languages, Problem-Solving Skills, Effective Communication, Teamwork, Time Management, Analytical Thinking
+|Reviews will encompass progress assessment against timelines and documentation, and review of any revisions made since the last review cycle.
+|The project leader or manager will institute a system for recognition and rewards to motivate team members and foster high performance.
+
+|Quality Assurance
+|Testers perform various types of testing, including functional testing, integration testing, performance testing, and user acceptance testing, to ensure the software meets quality standards.
+|Skills in Testing Methodologies, Critical Thinking, Effective Communication, Ability to Collaborate with those involved
+|The timing and structure of performance reviews will be decided according to the project's requirements and the policies established by the company.
+|The project leader or manager will institute a system for recognition and rewards to motivate team members and foster high performance.
+|===
 
 == Communication Management Plan
 
@@ -1905,121 +2468,6 @@ In the event of communication breakdown or issue urgency within the PubRAMS proj
 
 Adherence to this structured escalation process will address any communication-related issues within the PubRAMS project, resolving conflicts and fostering a collaborative environment.
 
-== Human Resources
-
-=== Introduction
-
-Effective human resource management is crucial for project success. It ensures that projects are staffed with the right individuals and managed professionally to deliver results on time. Clearly defining roles, duties, and performance metrics is vital for creating an efficient and effective project strategy.
-
-Our project team will be managed through this comprehensive plan, which will clearly define each team member's roles and responsibilities. Prioritizing communication will ensure optimal productivity. By outlining roles, decision-making authority, responsibilities, and required skills, this plan clarifies the key tasks for each project team member, ensuring everyone understands their contributions to the project's success.
-
-=== Roles and Responsibilities
-
-SemiByte will ensure effective implementation of the Human Resource Plan by clearly defining and assigning roles and responsibilities.
-
-[%header,cols=4*]
-|===
-|Role
-|Authority
-|Responsibility
-|Competency
-
-|Project Sponsor (Manuel Sebastian S. Sanchez)
-|Holds ultimate decision-making authority for the project.
-|Defines the project scope, goals, and objectives. Reviews and approves project deliverables and changes.
-|Demonstrates strong leadership qualities, strategic thinking, and effective stakeholder communication skills.
-
-|Product Owner (Manuel Sebastian S. Sanchez)
-|Approves the project's business case and budget, provides strategic direction and resources, and makes decisions on ideas pitched by the team, either approving or rejecting them as necessary.
-|Responsible for making strategic decisions, collaborating closely with the development team, and ensuring the attainment of business objectives.
-|Demonstrates strong leadership and strategic thinking skills. Communicates effectively, particularly in team meetings, and consistently maintains a professional demeanor throughout the project.
-
-|Project Manager (Jojo F. Castillo)
-|Holds authority within the project boundaries.
-|The Project Manager is tasked with overseeing the project's scope, ensuring it stays within predefined boundaries, while also being responsible for executing and delivering the project.
-|Demonstrates strong project management, leadership, and communication skills.
-
-|Project Leader (Chase Villarroel)
-|Facilitates the team's processes, ensuring adherence to agile principles.
-|Guides and monitors the team's progress, ensuring adherence to the Scrum framework. Works closely with the Project Manager to ensure the project progresses within scope.
-|Must possess a thorough understanding of Agile principles and Scrum practices, including proficiency in Scrum artifacts, ceremonies, and roles.
-
-|Project Team
-|Each team member may have varying levels of authority depending on their position and expertise.
-|The Project Team is accountable for creating project deliverables and collaborating with other team members to ensure project success. This involves comprehending and following the project's scope, identifying any risks or issues related to scope, and effectively communicating these matters to the Project Manager and Project Leader.
-|The competency of a project team encompasses a blend of technical skills, problem-solving abilities, and effective communication necessary for successful project execution.
-
-|Developers
-|Authority to identify and address technical issues, bugs, and challenges that arise during the development process.
-|Work with business analysts, designers, and testers to ensure effective coordination and successful delivery of project tasks.
-|Proficiency in relevant programming languages, software development expertise, and strong problem-solving skills.
-
-|Quality Assurance
-|Enforces adherence to quality standards, processes, and methodologies
-|Testers perform various types of testing, including functional testing, integration testing, performance testing, and user acceptance testing, to ensure the software meets quality standards.
-|Able to collaborate effectively with development teams, stakeholders, and other team members, prioritize clear communication and collaboration skills.
-|===
-
-=== Project Organizational Charts
-
-An organizational chart for PubRAMS provides a visual representation of the project team's structure and the reporting relationships within the project. This chart clearly outlines the hierarchy, roles, and responsibilities of each team member, ensuring efficient communication and coordination. It helps in understanding the flow of information and authority, facilitating better management and execution of project activities. At the top of the organizational chart, the Product Sponsor provides resources and support for the project and is responsible for making major decisions. This role ensures that the project aligns with the organization's strategic goals and has the necessary backing to succeed. Directly under the Project Sponsor is the Project Manager, who oversees the project from the planning phase through to the closing phase. The Project Manager is responsible for ensuring that the project stays on track, meets its objectives, and is completed on time and within budget. Directly under the Project Manager Is the Project Leader as they facilitate the agile methodology among the team, removes any obstacles, and ensures the team adheres to its agreed processes.
-
-ifdef::backend-docbook5[]
-image:../images/org.png[Organizational Chart,scaledwidth=4in]
-endif::backend-docbook5[]
-ifndef::backend-docbook5[]
-image:https://raw.githubusercontent.com/cgvillarroel/projman-documents/main/images/org.png[Organizational Chart]
-endif::backend-docbook5[]
-
-=== Staffing Management
-
-The Staffing Management Plan for PubRAMS will be thoroughly reviewed and monitored as it is critical to the project's successful deployment. It encompasses the strategies and procedures the team will employ to acquire, manage, and release personnel throughout the project lifecycle.
-
-* The project sponsor will ensure the acquisition of necessary personnel for the project, ensuring roles are filled with requisite skills and responsibilities. The majority of the workforce responsible for managing and maintaining the web application will be sourced internally.
-* Training programs will be implemented to address identified skill gaps among team members, ensuring they have the necessary knowledge and capabilities to perform effectively in their roles.
-* Regular performance reviews will be conducted and closely monitored to evaluate each team member's contributions to the project. These reviews serve as a mechanism to ensure alignment with project requirements and goals.
-
-The project's Human Resource and Staffing plan may undergo changes to accommodate contingencies and updates as the project progresses. Updates to the staffing management will ensure the fulfillment of necessary roles and responsibilities to successfully complete the project.
-
-[%header,cols=5*]
-|===
-|Role
-|Project Responsibility
-|Skills Required
-|Performance Review
-|Recognition and Rewards
-
-|Project Manager
-|The Project Manager is tasked with overseeing the project's scope, ensuring it stays within predefined boundaries, while also being responsible for executing and delivering the project.
-|Strong project management, leadership, and communication skills.
-|Regularly review performance, offer constructive feedback, and resolve any issues promptly.
-|The project manager will establish a recognition and rewards system to motivate team members and foster high performance.
-
-|Project Leader
-|Guides and monitors the team's progress, ensuring adherence to the Scrum framework. Works closely with the Project Manager to ensure the project progresses within scope.
-|Strong leadership Team management abilities Excellent communication Time management skills.
-|Regularly conduct performance reviews to assess team members' progress and achievements. Provide constructive feedback and set performance goals aligned with the project's objectives.
-|Recognize their exceptional leadership, successful project delivery, and their ability to inspire and motivate team members, leading to positive project outcomes.
-
-|Project Team
-|Actively participate in project activities, collaborate with team members, and deliver assigned tasks and deliverables on time.
-|Possess effective collaboration and communication skills, the ability to work well in a team environment, and a strong commitment to meeting project objectives and deadlines. Additionally, have skills in web development, database management, and other relevant technical areas.
-|Evaluate each team member's contributions based on their adherence to deadlines, quality of work, teamwork skills, and ability to meet project objectives.
-|The project leader or manager will institute a system for recognition and rewards to motivate team members and foster high performance.
-
-|Developers
-|Work with business analysts, designers, and testers to ensure effective coordination and successful delivery of project tasks.
-|Proficiency in Programming Languages, Problem-Solving Skills, Effective Communication, Teamwork, Time Management, Analytical Thinking
-|Reviews will encompass comprehensive code testing, progress assessment against timelines and documentation, and review of any revisions made since the last review cycle.
-|The project leader or manager will institute a system for recognition and rewards to motivate team members and foster high performance.
-
-|Quality Assurance
-|Testers perform various types of testing, including functional testing, integration testing, performance testing, and user acceptance testing, to ensure the software meets quality standards.
-|Skills in Testing Methodologies, Critical Thinking, Effective Communication, Ability to Collaborate with those involved
-|The timing and structure of performance reviews will be decided according to the project's requirements and the policies established by the company.
-|The project leader or manager will institute a system for recognition and rewards to motivate team members and foster high performance.
-|===
-
 == Quality Management Plan
 
 === Introduction
@@ -2149,6 +2597,157 @@ The following quality control measurements will be used to assess the effectiven
 . *Customer Satisfaction Surveys*: Post-launch surveys will be conducted to gauge user satisfaction with the system’s functionality and usability.
 
 Quality Control metrics will be reviewed, and the method will be adjusted as necessary during sprint reviews and retrospectives, and pinpoint potential improvement areas. The team will have regular assessments of the products’ quality and address any issues to ensure that the product satisfies the standards and requirements necessary.
+
+== Risk Management Plan
+
+=== Introduction
+
+To ensure the successful delivery of PubRAMS, a comprehensive risk management plan will be implemented. This plan will outline the team's approach to identifying, evaluating, and mitigating potential risks throughout the development process. Additionally, the plan will specifically address the project's top three identified risks, detailing strategies to minimize their impact. Through proactive risk management, the PubRAMS team will be well-equipped to navigate potential challenges and ensure project success.
+
+=== Top Three Risks
+
+The top three risks that were identified for PubRAMS are:
+
+. *Security Concerns* - PubRAMS takes data security seriously. A major risk for web applications is a security breach, where attackers gain unauthorized access to user information. This can happen through vulnerabilities in the application itself or by tricking users into giving away sensitive data.
+. *Technical Concerns* - Web applications can face technical hurdles like bugs, compatibility issues, and performance slowdowns. These can lead to downtime or a frustrating user experience.
+. *Time constraints* - The potential conflict between tight deadlines and maintaining high-quality standards. Rushing through development may lead PubRAMS to be unreliable, limited in functionality, and more difficult to maintain in the long run.
+
+=== Risk Management Approach
+
+The following are the risk management strategies that the team will implement for the associated risks:
+
+. *Risk Identification* -To identify potential risks during the development of PubRAMS, the team will analyze project requirements, objectives, and scope. This approach enables the team to pinpoint risks associated with the development process effectively.
+. *Risk Analysis* - After identifying potential risks, the team will analyze each risk based on its potential impact on the project. Severity and priority will be assigned to each identified risk using a risk matrix to ensure comprehensive evaluation.
+. *Risk Mitigation* - After identifying and analyzing the risks, the team will develop a risk mitigation plan, which includes strategies to reduce or eliminate these risks. These strategies may involve implementing backup systems, creating contingency plans, and enhancing security measures, among other actions.
+. *Risk Monitoring* - To finalize the risk management process, the team will continuously monitor and manage risks throughout the development phase. This includes regular review and updates of the risk management plan to address any emerging risks promptly and effectively.
+
+=== Risk Identification
+
+Risk identification is a crucial and foundational step in the risk management process.
+
+. *Program Security* - The lead programmer tests PubRAMS to identify any errors and potential problems, ensuring prompt solutions and avoiding delays.
+. *Resource Risks* - There is a risk that the project may face resource constraints, potentially leading to work stoppages, budget adjustments, or other delays.
+. *Human Error* - Factors such as lack of training, distractions, or misunderstandings can contribute to human errors, potentially causing delays in the project.
+. *Unpredictable Risks* - The project team acknowledges the possibility of unpredictable risks such as natural disasters, power outages, and internet disruptions that could impact the project.
+
+=== Risk Qualification and Prioritization
+
+[%header,cols=5*]
+|===
+|Risk ID
+|Risk Description
+|Likelihood
+|Impact
+|Justification
+
+|1
+|Program Security
+|High
+|High
+|The project is highly vulnerable to security breaches like malware, identity theft, or data loss due to sensitive information. These risks could disrupt processes and cause severe damage to clients and residents.
+
+|2
+|Resource Risks
+|Low
+|High
+|While the probability of facing a shortage of relevant resources and materials is low, it can moderately impact project completion and quality. Mitigation strategies should emphasize proactive resource planning.
+
+|3
+|Human Error
+|Medium
+|Medium
+|Human error is moderately likely during project execution. While it can impact project outcomes, its severity is lower compared to risks like scope creep or security vulnerabilities.
+
+|4
+|Unpredictable Risks
+|Medium
+|Medium
+|Unpredictable risks such as power shortages, internet interruptions, and natural disasters have a low to medium probability of occurring. Although rare, their impact on the project can range from work disruptions to a complete halt in progress, which is considered to have a medium to high impact.
+|===
+
+=== Risk Monitoring
+
+The Risk Monitoring approach ensures active management of risks throughout the project lifecycle. Continuous monitoring is crucial, along with comprehensive documentation to identify risk conditions effectively.
+
+According to the plan, the project team will integrate prioritizing risks into the project schedule. This enables the project team to specify when risks require immediate attention. Additionally, the project leader will ensure that the project team is aware of identified risks and their potential impact on the project.
+
+During team meetings, discussions will include updates on the status of identified risks, such as new risks discovered and the effectiveness of mitigation plans. Any required adjustments to the risk management plan will be collaboratively made with the project team.
+
+In summary, SemiByte will embrace an agile risk management methodology, emphasizing continuous improvement and adaptability. The risk management plan's effectiveness will be regularly assessed and adjusted as necessary to ensure the project achieves its objectives while upholding desired quality standards.
+
+=== Risk Mitigation and Avoidance
+
+To effectively mitigate and prevent potential risks in PubRAMS, the project team will craft a risk management plan that prioritizes each identified risk. Strategies will include developing backup plans, allocating extra resources, or adjusting project timelines to address likely delays.
+
+The project manager will employ the following key considerations and options for risk mitigation and avoidance:
+
+. *Resource Management* - Ensure the project team has the necessary skills, expertise, tools, and equipment to complete the project within budget and timeline constraints.
+. *Risk Assessment* - Conduct a thorough risk assessment early in the project to identify and analyze potential risks. Take prompt actions to address and mitigate these risks.\
+. *Backup Planning* - Develop backup plans and contingencies to prepare for potential risks. Oversee the development, testing, and confirmation of contingency plans for each identified risk.
+. *Communication* - Foster clear and open communication channels to minimize risks and prevent misunderstandings among the project team, sponsor, and stakeholders.
+. *Agile Approach* - Adopt Agile methodology to enable ongoing risk management, flexibility, and responsiveness to changes. Ensure adherence to Agile principles throughout the project.
+. *Capacity Management* - Ensuring that resources are allocated according to their capacity and capability to contribute to project success.
+
+=== Risk Register
+
+The team will keep a risk register documenting all identified risks, including their classification, probability, impact, and mitigation strategies. This register will be updated regularly throughout the development process to account for any changes in risk factors or the risk management approach. Serving as a vital reference, the risk register will help the project team effectively monitor and manage risks. Key criteria for maintaining the risk register include thorough identification, ongoing updates, and accessibility to stakeholders.
+
+* *Risk ID* - unique identifier assigned to each identified risk within a project or system.
+* *Risk Rank* - a system or method used to prioritize risks based on their likelihood and impact within a project or system.
+* *Description* - a concise summary outlining the nature of a risk and its potential consequences within a project or system.
+* *Category* - specific aspect or domain of the project to which a risk pertains.
+* *Destination/Owner* - the individual or team within the project organization responsible for managing and mitigating a specific risk.
+* *Probability* - likelihood or chance that a specific risk event will occur during the project lifecycle
+* *Impact* - potential effect or consequence that a specific risk event could have on the project objectives or deliverables.
+* *Status* - refers to its current state or condition within the risk management process.
+
+[%header,cols=8*]
+|===
+|Risk ID
+|Risk Rank
+|Description
+|Category
+|Destination/ Owner
+|Probability
+|Impact
+|Status
+
+|01
+|High
+|Team unable to meet project deadlines
+|Technical
+|Project Manager
+|High
+|High
+|In progress
+
+|02
+|High
+|Insufficient resources
+|Resources
+|Project Manager
+|Medium
+|High
+|In progress
+
+|03
+|Medium
+|Unexpected circumstances or occurrences such as power outages, natural catastrophes, etc.
+|
+|Project Manager
+|Medium
+|Medium
+|
+
+|04
+|
+|Potential security threats or vulnerabilities
+|Security
+|Project Manager
+|Medium
+|High
+|
+|===
 
 == Procurement Plan
 
